@@ -1,0 +1,12 @@
+# config/database.yml (snippet)
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: 5
+  username: todo_user
+  password: "1004"
+  host: localhost
+
+development:
+  <<: *default
+  database: todo_api_development
